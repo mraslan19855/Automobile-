@@ -31,6 +31,40 @@ const CARS = [
     demo: false
   },
 
+  // للبيع — لكزس LX600 2026 (17 صورة قابلة للتقليب)
+  {
+    id: 3,
+    name: "Lexus LX600 2026",
+    type: "sale",
+    city: "دمشق",
+    price: 128000,
+    year: 2026,
+    fuel: "بنزين",
+    gearbox: "أوتوماتيك",
+    engine: "3.5L V6 Twin-Turbo",
+    image: "1.jpeg.jpeg",
+    gallery: [
+      "1.jpeg.jpeg",
+      "2.jpeg.jpeg",
+      "3.jpeg.jpeg",
+      "4.jpeg.jpeg",
+      "5.jpeg.jpeg",
+      "6.jpeg.jpeg",
+      "7.jpeg.jpeg",
+      "8.jpeg.jpeg",
+      "9.jpeg.jpeg",
+      "10.jpeg.jpeg",
+      "11.jpeg.jpeg",
+      "12.jpeg.jpeg",
+      "13.jpeg.jpeg",
+      "14.jpeg.jpeg",
+      "15.jpeg.jpeg",
+      "16.jpeg.jpeg",
+      "17.jpeg.jpeg"
+    ],
+    demo: false
+  },
+
   // للإيجار — دمشق (السعر 30 دولار لكل سيارة)
   { id: 16, name: "Hyundai H1", type: "rent", city: "دمشق", price: 30, year: 2022, fuel: "ديزل", gearbox: "عادي", engine: "2.5L ديزل", image: "images/rent1.jpg.jpeg", demo: true },
   { id: 17, name: "Hyundai H1", type: "rent", city: "دمشق", price: 30, year: 2021, fuel: "ديزل", gearbox: "عادي", engine: "2.5L ديزل", image: "images/rent2.jpg.jpeg", demo: true },
